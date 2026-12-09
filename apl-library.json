@@ -1,20 +1,20 @@
 {
-  "name": "pastedeploy",
-  "package": "PasteDeploy",
-  "version": "1.0.0",
-  "title": "مكتبة pastedeploy — مكتبة paste للغة APL للغة APL",
-  "description": "مكتبة paste للغة APL. كلمات عربية للغة APL تلف حزمة paste.",
-  "entry": "pastedeploy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "PasteDeploy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pastedeploy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pastedeploy"
+ "name": "pastedeploy",
+ "package": "PasteDeploy",
+ "version": "1.0.0",
+ "title": "مكتبة pastedeploy للغة APL",
+ "description": "مكتبة paste للغة APL. كلمات عربية للغة APL تلف حزمة paste.",
+ "entry": "pastedeploy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "PasteDeploy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pastedeploy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pastedeploy"
 }
