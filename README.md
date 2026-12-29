@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة pastedeploy للغة APL
 
 مكتبة paste للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `paste`.
